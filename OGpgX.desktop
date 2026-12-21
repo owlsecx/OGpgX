@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OGpgX
+Comment=Offline GnuPG / OpenPGP keyring & configuration auditor
+Exec=OGpgX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OCipher;
+Keywords=OGpgX;owlsec;security;gnupg;gpg;openpgp;keyring;audit;
+StartupNotify=true
