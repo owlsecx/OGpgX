@@ -8,7 +8,7 @@ version = "1.0"
 description = "Offline GnuPG / OpenPGP keyring & configuration auditor — tolerant parsers for gpg.conf / gpg-agent.conf / dirmngr.conf, a crypto-preference and key-generation policy auditor, a colon-listing parser, an ASCII-armor reader with CRC24 and a read-only OpenPGP packet walker, a homedir permission scan, CWE + MITRE mapping, hardened templates and TXT/Markdown/JSON/CSV/SARIF exports; never decrypts anything"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["gnupg", "gpg", "openpgp", "keyring", "crypto", "audit", "sarif", "security", "hardening", "owlsec"]
 classifiers = [
