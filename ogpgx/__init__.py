@@ -8,7 +8,7 @@
 # read-only live listing. CWE + MITRE mapping, hardened templates and
 # TXT / Markdown / JSON / CSV / SARIF 2.1.0 exports. Never decrypts anything.
 
-__version__ = "1.0"
+__version__ = "2.0.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"
