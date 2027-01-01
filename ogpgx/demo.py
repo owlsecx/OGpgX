@@ -57,7 +57,7 @@ def _demo_listing(now: int) -> str:
         f"sub:f:1024:1:5555666677778888:{now - 5 * y}::::::e::::::23:",
         f"sec:u:255:22:{fp3[-16:]}:{now - y}:{now + y}::u:::scESC:::+:::ed25519:::0:",
         f"fpr:::::::::{fp3}:",
-        f"uid:u::::{now - y}::CCCC::Khaled Demo <demo@owlsec.org>::::::::::0:",
+        f"uid:u::::{now - y}::CCCC::Alice Demo <demo@owlsec.org>::::::::::0:",
         f"ssb:u:255:18:9999AAAABBBBCCCC:{now - y}:{now + y}:::::e:::+:::cv25519::",
         "garbage line without colons",
         "pub:broken",
